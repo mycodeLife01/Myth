@@ -1,0 +1,5 @@
+{
+  "name": "Myth - AI Workspace",
+  "description": "A modern, high-performance RAG Q&A agent workspace featuring a landing page, authentication flows, and a notebook management dashboard.",
+  "requestFramePermissions": []
+}
